@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VELORA BEAUTY — Rouge campaign. Precision color. Lacquered shine. Designed to be seen.">
+  <title>VELORA BEAUTY | Rouge Campaign</title>
+  
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Fine Film Grain Overlay for Luxury Texture -->
+  <div class="film-grain-overlay" aria-hidden="true"></div>
+
+  <!-- Fixed Minimal Navigation -->
+  <header class="navbar" id="navbar">
+    <a href="#" class="nav-brand" id="nav-logo">VELORA</a>
+    <nav class="nav-links" id="nav-menu">
+      <a href="#shop" class="nav-link">SHOP</a>
+      <a href="#collection" class="nav-link">COLLECTION</a>
+      <a href="#about" class="nav-link">ABOUT</a>
+    </nav>
+    <a href="#discover" class="nav-cta-btn" id="nav-cta">DISCOVER</a>
+    
+    <!-- Mobile Menu Toggle Button -->
+    <button class="mobile-toggle" aria-label="Toggle navigation menu" id="mobile-toggle-btn">
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer" id="mobile-drawer">
+    <nav class="drawer-links">
+      <a href="#shop" class="drawer-link">SHOP</a>
+      <a href="#collection" class="drawer-link">COLLECTION</a>
+      <a href="#about" class="drawer-link">ABOUT</a>
+      <a href="#discover" class="drawer-cta-btn">DISCOVER</a>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Cinematic Scroll-linked Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="hero-bg-container">
+        <!-- Radial light and vignettes are defined in CSS -->
+        <div class="hero-radial-glow" aria-hidden="true"></div>
+        <div class="hero-vignette" aria-hidden="true"></div>
+        
+        <!-- HTML5 Canvas for the 120/136-frame animation sequence -->
+        <canvas id="hero-canvas" class="hero-canvas"></canvas>
+        
+        <!-- Fallback static image for prefers-reduced-motion and loading -->
+        <div class="hero-fallback-bg" id="hero-fallback" aria-hidden="true"></div>
+      </div>
+      
+      <div class="hero-content-wrapper">
+        <!-- Elevated Content Panel -->
+        <div class="hero-panel velora-card" id="hero-panel">
+          <h1 class="hero-headline">
+            <span class="headline-text headline-initial" id="headline-initial">COLOR<br>THAT TURNS HEADS.</span>
+            <span class="headline-text headline-final" id="headline-final">OWN<br>THE LOOK.</span>
+          </h1>
+          <p class="hero-subtext">Precision color. Lacquered shine. Designed to be seen.</p>
+          <button class="hero-cta" id="hero-cta-btn" aria-label="Discover Rouge Collection">DISCOVER ROUGE</button>
+        </div>
+      </div>
+
+      <!-- Bottom HUD / Scroll Indicator -->
+      <div class="hero-hud">
+        <div class="hud-brand-tag">VELORA BEAUTY &copy; 2026</div>
+        <div class="hero-scroll-indicator">
+          <span class="scroll-arrow" aria-hidden="true">↓</span>
+          <span class="scroll-text">Scroll to turn</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Velora Rouge Product Reveal -->
+    <section class="section-reveal" id="product-reveal">
+      <!-- Ambient radial lighting behind the model/product -->
+      <div class="reveal-radial-glow" aria-hidden="true"></div>
+      
+      <div class="section-container split-layout">
+        <!-- Editorial Text Column (Left) -->
+        <div class="split-col-left content-block velora-card">
+          <span class="section-number">01 — SIGNATURE COLOR</span>
+          <h2 class="section-title">VELORA ROUGE</h2>
+          <h3 class="section-subtitle">No. 07 — After Dark</h3>
+          <p class="section-body">
+            Saturated rose color with a luminous, lacquered finish and a refined editorial edge.
+          </p>
+          <div class="reveal-actions">
+            <button class="btn-primary" id="btn-explore-rouge" aria-label="Explore Rouge Collection">EXPLORE ROUGE</button>
+          </div>
+        </div>
+
+        <!-- Product Visual Column (Right) -->
+        <div class="split-col-right product-visual-wrapper" id="product-visual-anchor">
+          <!-- Hover container translates and scales on hover over the entire area -->
+          <div class="product-hover-container">
+            <!-- Subtle backdrop shadow -->
+            <div class="shadow-element" id="product-shadow"></div>
+            <!-- Decorative background product (Closed lipstick) -->
+            <img src="public/assets/images/product_rouge_closed.png" alt="" class="product-image decorative-product" id="product-closed" aria-hidden="true">
+            <!-- Main foreground product (Open lipstick) -->
+            <img src="public/assets/images/product_rouge_open.png" alt="Velora Rouge open lipstick tube No. 07 After Dark showing saturated rose color" class="product-image main-product" id="product-open">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Lip Texture / Smear Reveal -->
+    <section class="section-reveal section-texture" id="texture-reveal">
+      <!-- Diffused backdrop light -->
+      <div class="reveal-radial-glow texture-glow" aria-hidden="true"></div>
+      
+      <div class="section-container split-layout asymmetric">
+        <!-- Smear Visual Column (Left, occupying 58% width) -->
+        <div class="split-col-left smear-visual-wrapper" id="smear-visual-anchor">
+          <!-- Parallax wrapper and hover container -->
+          <div class="smear-parallax-wrap" id="smear-image-container">
+            <div class="smear-hover-container" id="smear-image-wrap">
+              <img src="public/assets/images/product_rouge_smear.png" alt="Saturated Velora Rouge lipstick creamy swatch smear showing smooth glossy texture" class="smear-image" id="smear-image">
+            </div>
+          </div>
+        </div>
+
+        <!-- Editorial Text Column (Right, occupying 38% width) -->
+        <div class="split-col-right content-block">
+          <span class="section-number">02 — TEXTURE</span>
+          
+          <!-- Masked Headline for Line-by-Line Reveal -->
+          <h2 class="section-title headline-animated" id="texture-headline">
+            <span class="text-mask-line">
+              <span class="text-mask-line-inner">COLOR YOU</span>
+            </span>
+            <span class="text-mask-line">
+              <span class="text-mask-line-inner">CAN FEEL.</span>
+            </span>
+          </h2>
+          
+          <p class="section-body">
+            A rich, creamy sweep of saturated rose with a luminous finish designed to catch the light.
+          </p>
+          <div class="reveal-actions">
+            <button class="btn-primary" id="btn-explore-texture" aria-label="Explore Texture Details">EXPLORE ROUGE</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Lips Close-Up Campaign -->
+    <section class="section-reveal section-closeup" id="closeup-campaign">
+      <div class="section-container split-layout reversed-asymmetry">
+        <!-- Editorial Text Column (Left, occupying 38% width) -->
+        <div class="split-col-left content-block">
+          <span class="section-number">03 — THE FINISH</span>
+          
+          <!-- Masked Headline for Line-by-Line Reveal -->
+          <h2 class="section-title headline-animated" id="closeup-headline">
+            <span class="text-mask-line">
+              <span class="text-mask-line-inner">HIGH SHINE.</span>
+            </span>
+            <span class="text-mask-line">
+              <span class="text-mask-line-inner">ZERO SHY.</span>
+            </span>
+          </h2>
+          
+          <p class="section-body">
+            A polished rose finish with dimension, depth and light-catching gloss.
+          </p>
+          <div class="reveal-actions">
+            <button class="btn-primary btn-closeup-cta" id="btn-discover-shade" aria-label="Discover The Rouge Shade">DISCOVER THE SHADE</button>
+          </div>
+        </div>
+
+        <!-- Lips Visual Column (Right, occupying 58% width) -->
+        <div class="split-col-right lips-visual-wrapper" id="lips-visual-anchor">
+          <!-- Parallax wrapper and hover container -->
+          <div class="lips-parallax-wrap" id="lips-image-container">
+            <div class="lips-hover-container" id="lips-image-wrap">
+              <img src="public/assets/images/campaign_lips_closeup.png" alt="Close-up of model's lips showing high-shine and dimension of Velora Rouge lipstick shade After Dark" class="lips-image" id="lips-image">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Velora Editorial Collection Cards -->
+    <section class="section-reveal section-collection" id="collection-cards">
+      <!-- Soft ambient backdrop lighting -->
+      <div class="reveal-radial-glow cards-radial-glow" aria-hidden="true"></div>
+      
+      <div class="collection-header">
+        <span class="section-number">04 — THE COLLECTION</span>
+        <h2 class="collection-headline">THE EDITORIAL EDIT</h2>
+      </div>
+
+      <div class="cards-grid">
+        <!-- Card 1: Rouge Lipstick -->
+        <div class="product-card velora-card" data-rotate="-3" data-y-offset="0">
+          <div class="card-visual-wrapper">
+            <div class="card-product-shadow"></div>
+            <img src="public/assets/images/product_rouge_open.png" alt="Velora Rouge open lipstick tube shade After Dark" class="card-product-image">
+          </div>
+          <div class="card-content-block">
+            <span class="card-category">ROUGE LIPSTICK</span>
+            <h3 class="card-title">Velora Rouge</h3>
+            <p class="card-desc">Saturated lacquer shine.</p>
+            <a href="#discover" class="card-link" aria-label="Explore Velora Rouge lipstick">Explore &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Card 2: Smear Swatch -->
+        <div class="product-card velora-card" data-rotate="2" data-y-offset="20">
+          <div class="card-visual-wrapper">
+            <div class="card-product-shadow swatch-shadow"></div>
+            <img src="public/assets/images/product_rouge_smear.png" alt="Velora Rouge lipstick creamy smear swatch" class="card-product-image swatch-image">
+          </div>
+          <div class="card-content-block">
+            <span class="card-category">SMEAR SWATCH</span>
+            <h3 class="card-title">Creamy Swatch</h3>
+            <p class="card-desc">Luminous rose blend.</p>
+            <a href="#discover" class="card-link" aria-label="Explore Creamy Swatch">Explore &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Card 3: Closed Case -->
+        <div class="product-card velora-card" data-rotate="-1" data-y-offset="-10">
+          <div class="card-visual-wrapper">
+            <div class="card-product-shadow case-shadow"></div>
+            <img src="public/assets/images/product_rouge_closed.png" alt="Velora Rouge lipstick closed container case" class="card-product-image case-image">
+          </div>
+          <div class="card-content-block">
+            <span class="card-category">CLOSED CASE</span>
+            <h3 class="card-title">Luxury Sleeve</h3>
+            <p class="card-desc">Tactile campaign case.</p>
+            <a href="#discover" class="card-link" aria-label="Explore Luxury Sleeve">Explore &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Card 4: Finished Look -->
+        <div class="product-card velora-card" data-rotate="3" data-y-offset="15">
+          <div class="card-visual-wrapper">
+            <div class="card-product-shadow face-shadow"></div>
+            <img src="public/assets/images/campaign_lips_closeup.png" alt="Model's finished high-shine lips look" class="card-product-image face-image">
+          </div>
+          <div class="card-content-block">
+            <span class="card-category">FINISHED LOOK</span>
+            <h3 class="card-title">Lacquered Shine</h3>
+            <p class="card-desc">Dimension and depth.</p>
+            <a href="#discover" class="card-link" aria-label="Explore Lacquered Shine">Explore &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Radiance Serum Feature -->
+    <section class="section-reveal section-serum" id="radiance-feature">
+      <!-- Soft ambient backdrop lighting -->
+      <div class="reveal-radial-glow serum-glow" aria-hidden="true"></div>
+      
+      <div class="section-container split-layout">
+        <!-- Serum Visual Column (Left, occupying 58% width) -->
+        <div class="split-col-left serum-visual-wrapper" id="serum-visual-anchor">
+          <!-- Main shadow anchor -->
+          <div class="serum-shadow-element" id="serum-shadow" aria-hidden="true"></div>
+          
+          <!-- Closed bottle parallax container -->
+          <div class="serum-image-wrap" id="serum-closed-wrap">
+            <img src="public/assets/images/product_radiance_serum.png" alt="Velora Radiance Serum closed dropper bottle" class="serum-image main-serum" id="serum-closed">
+          </div>
+          
+          <!-- Open dropper parallax container (shifted offset) -->
+          <div class="serum-image-wrap" id="serum-open-wrap">
+            <img src="public/assets/images/product_radiance_serum_open.png" alt="Velora Radiance Serum open dropper pipette showing light reflective formula" class="serum-image open-serum" id="serum-open">
+          </div>
+        </div>
+
+        <!-- Editorial Text Column (Right, occupying 38% width, styled as card) -->
+        <div class="split-col-right content-block velora-card" id="serum-text-card">
+          <span class="section-number">05 — RADIANCE</span>
+          
+          <!-- Masked Headline for Line-by-Line Reveal -->
+          <h2 class="section-title headline-animated" id="serum-headline">
+            <span class="text-mask-line">
+              <span class="text-mask-line-inner">MAKEUP MEETS</span>
+            </span>
+            <span class="text-mask-line">
+              <span class="text-mask-line-inner">RADIANCE.</span>
+            </span>
+          </h2>
+          
+          <p class="section-body">
+            A softer side of VELORA — luminous textures, refined finishes and skin-first beauty.
+          </p>
+          <div class="reveal-actions">
+            <button class="btn-primary btn-serum-cta" id="btn-explore-radiance" aria-label="Explore Radiance Serum Details">EXPLORE RADIANCE</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Campaign Image Footer (Centered Lookbook card) -->
+      <div class="serum-campaign-footer" id="serum-campaign-anchor">
+        <div class="campaign-image-container velora-card" id="serum-campaign-card">
+          <img src="public/assets/images/campaign_radiance_serum.png" alt="Model showing fresh luminous skin look using Velora Radiance Serum" class="campaign-serum-img" id="serum-campaign-img">
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 8: Final Campaign + CTA -->
+    <section class="section-reveal section-final" id="final-campaign">
+      <!-- Soft highlight glow -->
+      <div class="reveal-radial-glow final-glow" aria-hidden="true"></div>
+      
+      <div class="section-container split-layout">
+        <!-- Visual Column (Left, occupying 58% width) -->
+        <div class="split-col-left final-visual-wrapper" id="final-visual-anchor">
+          <!-- Parallax wrapper for still-life image -->
+          <div class="final-image-wrap" id="stilllife-wrap">
+            <img src="public/assets/images/campaign_product_stilllife.png" alt="Velora Beauty lip products still-life arrangement" class="final-image main-stilllife" id="stilllife-img">
+          </div>
+          
+          <!-- Overlapping parallax wrapper for texture frame -->
+          <div class="final-image-wrap" id="texture-frame-wrap">
+            <img src="public/assets/images/campaign_rouge_texture_frame.png" alt="Velora Rouge lipstick campaign visual frame showing smooth rose texture swatch" class="final-image texture-frame" id="texture-frame-img">
+          </div>
+        </div>
+
+        <!-- Editorial Text Column (Right, occupying 38% width, styled as card) -->
+        <div class="split-col-right content-block velora-card" id="final-text-card">
+          <span class="section-number">06 — THE FINAL LOOK</span>
+          
+          <!-- Masked Headline for Line-by-Line Reveal -->
+          <h2 class="section-title headline-animated" id="final-headline">
+            <span class="text-mask-line">
+              <span class="text-mask-line-inner">YOUR LOOK.</span>
+            </span>
+            <span class="text-mask-line">
+              <span class="text-mask-line-inner">YOUR MOMENT.</span>
+            </span>
+          </h2>
+          
+          <p class="section-body">
+            Beauty designed to feel expressive, tactile and entirely your own.
+          </p>
+          <div class="reveal-actions final-action-group">
+            <button class="btn-primary btn-magnetic" id="btn-explore-velora" aria-label="Explore the full Velora Beauty Collection">EXPLORE VELORA</button>
+            <button class="btn-secondary" id="btn-back-to-top" aria-label="Scroll back to top of the page">BACK TO TOP</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Integrated Minimal Footer -->
+      <footer class="campaign-footer">
+        <div class="footer-container">
+          <div class="footer-brand">VELORA BEAUTY</div>
+          <div class="footer-links">
+            <a href="#collection" class="footer-link">Collection</a>
+            <a href="#about" class="footer-link">About</a>
+            <a href="#contact" class="footer-link">Contact</a>
+            <a href="https://instagram.com" target="_blank" class="footer-link" rel="noopener noreferrer">Instagram</a>
+          </div>
+          <div class="footer-copyright">
+            &copy; 2026 VELORA. Experimental portfolio concept.
+          </div>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <!-- Scripts -->
+  <!-- GSAP & ScrollTrigger from CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <!-- Application JS -->
+  <script src="app.js"></script>
+</body>
+</html>
